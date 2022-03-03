@@ -6,6 +6,7 @@
 -------------------------------------------------------------------------------------------------------
 #### 3. A descrição sucinta do produto de software que será produzido
 O Whale será um produto para comércios que desejam aumentar o número e qualidade de suas vendas e produtividade na hora de gerir seu estoque, tendo um sistema que integre precificação, entrada e saída de produtos, controle de caixa e conexão com diversas formas de pagamento.
+
 -------------------------------------------------------------------------------------------------------
 #### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 Os clientes são varejistas que possuam lojas físicas e queiram uma alternativa para atender os clientes de maneira dinâmica por meio de um dispositivo móvel. Ao invés do comprador, na loja, ter que dirigir-se ao caixa onde possui um computador desktop, poderá realizar o pagamento rapidamente (pix, qrcode, NFC, cartão, transferências, etc.) com um lojista que esteja equipado com o aplicativo Whale.
