@@ -1,1 +1,2 @@
-Welcome to the whale-project wiki!
+# Bem-vindo ao whale-project wiki!
+![img](https://i.imgur.com/gfzbbmo.png)
